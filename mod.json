@@ -1,0 +1,15 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "pasyalrt.autolayout",
+	"name": "Auto Layout",
+	"version": "v1.0.0",
+	"developer": "pasyalrt",
+	"description": "Generate object patterns (spiral, wave, circle, grid) in the editor with one click.",
+	"tags": ["editor", "utility"]
+}
